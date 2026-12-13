@@ -66,3 +66,4 @@ Retrologue 2 uses modeled analog waveforms rather than wavetable import, so shap
 Steinberg and Retrologue are trademarks of Steinberg Media Technologies GmbH. This page is an independent quick-start guide and is not affiliated with or endorsed by Steinberg.
 
 <!-- m:c895ed669a -->
+
